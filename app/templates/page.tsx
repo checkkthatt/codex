@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CloudArrowUpIcon, DocumentArrowDownIcon } from "@heroicons/react/24/outline";
+import { CloudArrowUpIcon, DocumentArrowDownIcon } from "../../components/icons";
 import { format } from "date-fns";
 import { Card } from "../../components/Card";
 import { Table } from "../../components/Table";

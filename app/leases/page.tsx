@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { format, parseISO } from "date-fns";
-import { PlusIcon } from "@heroicons/react/24/outline";
+import { PlusIcon } from "../../components/icons";
 import { Card } from "../../components/Card";
 import { Table } from "../../components/Table";
 import { StatusChip } from "../../components/StatusChip";

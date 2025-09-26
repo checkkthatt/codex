@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PlusIcon } from "@heroicons/react/24/outline";
+import { PlusIcon } from "../../components/icons";
 import { Card } from "../../components/Card";
 import { Table } from "../../components/Table";
 import { Modal } from "../../components/Modal";

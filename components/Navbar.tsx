@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bars3Icon, BellIcon, MagnifyingGlassIcon, MoonIcon, SunIcon } from "@heroicons/react/24/outline";
+import { Bars3Icon, BellIcon, MagnifyingGlassIcon, MoonIcon, SunIcon } from "./icons";
 import { useState } from "react";
 import { useGlobalSearch } from "../hooks/useGlobalSearch";
 import { useTheme } from "../app/theme-provider";
